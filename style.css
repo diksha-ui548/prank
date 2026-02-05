@@ -1,0 +1,56 @@
+.typing {
+  font-size: 18px;
+  margin-top: 15px;
+  min-height: 40px;
+  color: #ff4d6d;
+}
+.screen{
+    display: none;
+
+}
+.body{
+   margin: 0;
+   height: 100vh;
+   display: flex;
+   background-color: radial-gradent(circle,#ff9aa2,#ff4d6d);
+   text-align: center;
+   justify-content: center;
+   font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.card{
+    width: 340px;
+    padding: 25px;
+    background: #d1a57c;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+.screen.active{
+    display: block;
+}
+
+.progress-box{
+    width: 100%;
+    height: 12px;
+    background: #c58383;
+    border: radius 10px;
+    margin: 0;
+    overflow: hidden;
+}
+.progress-bar{
+    height: 100%;
+    width: 0;
+    background: linear-gradient(to right,#ff4d6d,#ff85a1);
+    transition: width 0.3s;
+}
+
+.cursor::after {
+  content: "|";
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%,50% { opacity: 1; }
+  51%,100% { opacity: 0; }
+}
